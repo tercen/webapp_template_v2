@@ -1,9 +1,10 @@
+import 'package:APP_NAME/styles.dart';
+import 'package:APP_NAME/widgets/tooltip_widget.dart';
 import 'package:flutter/material.dart';
-import '../../model/id_label.dart';
-import '../../widgets/tooltip_widget.dart';
-import '../../service/api_service.dart';
-import '../../service/project_service.dart';
-import '../styles.dart';
+import 'package:webapp_commons/model/id_label.dart';
+import 'package:webapp_commons/service/api_service.dart';
+import 'package:webapp_commons/service/project_service.dart';
+
 
 
 class HomeScreen extends StatefulWidget {

@@ -503,7 +503,7 @@ packages:
     description:
       path: webapp_commons
       ref: v2
-      resolved-ref: e82a88e074ec7db577d61372bbceb9ce2cf2ea8e
+      resolved-ref: "76ad601acfcf943306df6143f432dcb2c8cf792a"
       url: "git@github.com:tercen/webapp_lib"
     source: git
     version: "2.0.0-build1"

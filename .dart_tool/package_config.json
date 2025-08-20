@@ -381,7 +381,7 @@
     },
     {
       "name": "webapp_commons",
-      "rootUri": "file:///home/thiago/.pub-cache/git/webapp_lib-e82a88e074ec7db577d61372bbceb9ce2cf2ea8e/webapp_commons",
+      "rootUri": "file:///home/thiago/.pub-cache/git/webapp_lib-76ad601acfcf943306df6143f432dcb2c8cf792a/webapp_commons",
       "packageUri": "lib/",
       "languageVersion": "3.3"
     },
@@ -398,7 +398,7 @@
       "languageVersion": "3.0"
     }
   ],
-  "generated": "2025-08-20T16:56:45.920568Z",
+  "generated": "2025-08-20T17:32:11.540260Z",
   "generator": "pub",
   "generatorVersion": "3.5.4",
   "flutterRoot": "file:///usr/bin/flutter",
